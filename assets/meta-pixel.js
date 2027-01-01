@@ -60,14 +60,14 @@
     var style = document.createElement("style");
     style.id = "app-cookie-styles";
     style.textContent =
-      ".app-cookie-banner{position:fixed;left:16px;right:16px;bottom:84px;z-index:1000;max-width:430px;margin:0 auto;background:#fffdf7;color:#1b2e4a;border:1px solid #d9bd85;border-radius:14px;box-shadow:0 12px 32px rgba(10,18,32,.28);padding:14px 16px;font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:14px;line-height:1.45;text-align:left}" +
-      ".app-cookie-banner p{margin:0 0 12px}" +
-      ".app-cookie-actions{display:flex;gap:10px;justify-content:flex-end}" +
-      ".app-cookie-actions button{appearance:none;border-radius:999px;padding:9px 18px;font:inherit;font-weight:600;cursor:pointer}" +
+      ".app-cookie-banner{position:fixed;left:10px;right:10px;bottom:84px;z-index:1000;max-width:620px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:7px 10px;background:rgba(255,253,247,.97);color:#1b2e4a;border:1px solid #d9bd85;border-radius:10px;box-shadow:0 4px 16px rgba(10,18,32,.22);padding:8px 10px;font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:12px;line-height:1.35;text-align:left}" +
+      ".app-cookie-banner p{margin:0;flex:1 1 220px}" +
+      ".app-cookie-actions{display:flex;gap:8px;flex:0 0 auto}" +
+      ".app-cookie-actions button{appearance:none;border-radius:999px;padding:6px 14px;min-width:76px;text-align:center;font:inherit;font-weight:600;cursor:pointer}" +
       ".app-cookie-accept{background:#1b2e4a;color:#fff;border:1px solid #1b2e4a}" +
       ".app-cookie-reject{background:transparent;color:#1b2e4a;border:1px solid #1b2e4a}" +
       ".app-cookie-actions button:focus-visible{outline:3px solid #d9bd85;outline-offset:2px}" +
-      "@media (max-width:640px){.app-cookie-banner{bottom:76px;padding:12px 14px;font-size:13px}}";
+      "@media (max-width:640px){.app-cookie-banner{left:8px;right:8px;bottom:82px;padding:7px 8px;font-size:11.5px;gap:6px 8px}.app-cookie-banner p{flex-basis:170px}.app-cookie-actions button{padding:5px 10px;min-width:68px}}";
     document.head.appendChild(style);
   }
 
@@ -87,7 +87,7 @@
     banner.setAttribute("aria-label", "Cookies");
     banner.setAttribute("aria-live", "polite");
     banner.innerHTML =
-      "<p>Usamos cookies de medição (Pixel da Meta) para entender as visitas e melhorar nossos anúncios. Você pode aceitar ou recusar.</p>" +
+      "<p>Cookies de medição (Pixel da Meta) para visitas e anúncios. Aceitar ou recusar?</p>" +
       '<div class="app-cookie-actions">' +
       '<button type="button" class="app-cookie-reject">Recusar</button>' +
       '<button type="button" class="app-cookie-accept">Aceitar</button>' +
